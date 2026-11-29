@@ -1,0 +1,27 @@
+{
+  "name": "noteflow",
+  "version": "1.0.0",
+  "description": "NoteFlow – Modern, Production-ready Smart Notes Management and Productivity Workspace (MERN Stack)",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "server": "npm --prefix backend run dev",
+    "client": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "test:backend": "node backend/test-api.js"
+  },
+  "keywords": [
+    "mern",
+    "noteflow",
+    "mongodb",
+    "express",
+    "react",
+    "nodejs",
+    "productivity",
+    "notes-workspace",
+    "tailwind"
+  ],
+  "author": "NoteFlow Team",
+  "license": "MIT"
+}
